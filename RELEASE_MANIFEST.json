@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "ov_regionclip_model.pth",
+      "run": "ov_regionclip",
+      "sha256": "8c4a95a6bab4a03aab05df4fefef086784e0a48621428aa075781a7c7077a7c2",
+      "mb": 19.3
+    }
+  ]
+}
