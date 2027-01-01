@@ -1,0 +1,34 @@
+{
+  "model": "ov_regionclip_s778",
+  "group": "OVD",
+  "stage": "S-train",
+  "metric": "AP50_novel",
+  "value": 0.9728172081552904,
+  "baseline": 0.008327913676261149,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2083
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-01 09:45:42",
+  "extra": {
+    "params": 4821286,
+    "light_reimplementation": true,
+    "data": "synthetic",
+    "seed": 778,
+    "bs": 32,
+    "images": 4000,
+    "ap50_base": 0.9758796029570909,
+    "simple_reference": 0.008327913676261149,
+    "steps_total": 17977,
+    "train_min": 9.0,
+    "peak_vram_gb": 1.79,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.0025950809202513,
+  "last10_loss": 0.08415352401077399,
+  "steps": 7609,
+  "gpu_h": 0.151,
+  "end": "2027-01-01 09:54:46"
+}
